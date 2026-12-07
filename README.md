@@ -24,12 +24,12 @@
     </td>
     <td width="420" align="left">
       <pre>
-OS      : Windows / Linux
+OS      : MacOS / Linux
 Role    : Student & Developer
-Focus   : Algorithms, Systems, Web
+Focus   : Security, Infra, AI
 Exp     : 1+ Year of Programming
 Theme   : Dark Purple & Monochrome
-Motto   : "Build, Break, Learn, Repeat."</pre>
+Motto   : "Never Trust, Always Verify."</pre>
     </td>
   </tr>
 </table>
