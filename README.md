@@ -89,7 +89,7 @@ Motto   : "Never Trust, Always Verify."</pre>
 <a href="mailto:lackoy09@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-13111C?style=for-the-badge&logo=gmail&logoColor=D8B4FE" />
 </a>
-<a href="https://www.instagram.com/7an._x">
+<a href="https://www.instagram.com/hd_xu9.l0">
   <img src="https://img.shields.io/badge/Instagram-13111C?style=for-the-badge&logo=instagram&logoColor=FFFFFF" />
 </a>
 <img src="https://img.shields.io/badge/Discord%20|%20lackoy09-13111C?style=for-the-badge&logo=discord&logoColor=D8B4FE" />
