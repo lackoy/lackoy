@@ -54,6 +54,11 @@ motto   : Never Trust, Always Verify.</pre>
 <p>
   <img src="https://skillicons.dev/icons?i=linux,docker,git,github,vscode,idea&theme=dark" alt="Tools" />
 </p>
+<p>
+  <img src="https://img.shields.io/badge/Herdr-09090B?style=flat-square&logoColor=C4B5FD" alt="Herdr" />
+  <img src="https://img.shields.io/badge/Orca-09090B?style=flat-square&logoColor=C4B5FD" alt="Orca" />
+  <img src="https://img.shields.io/badge/Hermes-09090B?style=flat-square&logoColor=C4B5FD" alt="Hermes" />
+</p>
 
 <br/>
 
