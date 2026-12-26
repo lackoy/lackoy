@@ -53,8 +53,8 @@ motto   : Never Trust, Always Verify.</pre>
 </p>
 <p>
   <img src="https://skillicons.dev/icons?i=linux,docker,git,github,vscode,idea&theme=dark" height="48" alt="Tools" />
-  <img src="./icons/herdr.svg" width="48" height="48" alt="Herdr" title="Herdr" />
-  <img src="./icons/orca.svg" width="48" height="48" alt="Orca" title="Orca" />
+  <img src="./icons/herdr.png" width="48" height="48" alt="Herdr" title="Herdr" />
+  <img src="./icons/orca.png" width="48" height="48" alt="Orca" title="Orca" />
   <img src="./icons/hermes.svg" width="48" height="48" alt="Hermes" title="Hermes" />
 </p>
 
