@@ -5,8 +5,8 @@
 <p><code>Never Trust, Always Verify.</code></p>
 
 <p>
-  <a href="https://https://lackoy.is-a.dev/">
-    <img src="https://img.shields.io/badge/Portfolio-lackoy--portfolio.vercel.app-09090B?style=flat-square&labelColor=C4B5FD" alt="Portfolio" />
+  <a href="https://lackoy.is-a.dev/">
+    <img src="https://img.shields.io/badge/Portfolio-lackoy.is-a.dev-09090B?style=flat-square&labelColor=C4B5FD" alt="Portfolio" />
   </a>
 </p>
 
